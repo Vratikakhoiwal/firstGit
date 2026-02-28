@@ -1,3 +1,4 @@
 # firstGit
 my first git repository
-Author- vratika khoiwal
+Author- vratika khoiwal(student)
+
